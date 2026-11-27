@@ -4,16 +4,11 @@ import { useState } from "react";
 import { ChevronUp, ChevronDown, ArrowLeft, CheckCircle, XCircle } from "lucide-react";
 import Link from "next/link";
 import sirahData from "@/data/sirahData.json";
-import { SirahEvent, SirahPeriod } from "@/types/sirah";
+import { SirahEvent } from "@/types/sirah";
 
 type QuizMode = "timeline" | "pilihan" | null;
 
-const PERIOD_COLORS: Record<SirahPeriod, string> = {
-  Mekah: "#10B981",
-  Hijrah: "#F59E0B",
-  Madinah: "#3B82F6",
-  "Khulafaur Rasyidin": "#8B5CF6",
-};
+
 
 interface TimelineSortState {
   events: SirahEvent[];
