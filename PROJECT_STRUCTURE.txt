@@ -1,0 +1,375 @@
+════════════════════════════════════════════════════════════════════════════════
+                        SIRAHMAP PGSD - PROJECT STRUCTURE
+════════════════════════════════════════════════════════════════════════════════
+
+ROOT DIRECTORY: c:\Users\RIJAL\Documents\project kiro\IDAGAMA\
+
+CONFIGURATION FILES
+════════════════════════════════════════════════════════════════════════════════
+├── package.json                    [NPM Dependencies & Scripts]
+│   └── Contains: React, Next.js, TypeScript, Tailwind, Leaflet, Lucide
+│
+├── tsconfig.json                   [TypeScript Configuration]
+│   └── Strict mode, path alias (@/*), JSX react-jsx
+│
+├── tsconfig.node.json              [TypeScript for build tools]
+│
+├── next.config.js                  [Next.js Configuration]
+│   └── Minimal config for App Router
+│
+├── tailwind.config.ts              [Tailwind CSS Configuration]
+│   └── Custom colors (sirah-mekah, sirah-hijrah, etc.)
+│
+├── postcss.config.js               [PostCSS Configuration]
+│   └── Tailwind & Autoprefixer plugins
+│
+└── .gitignore                      [Git Ignore Rules]
+    └── node_modules/, .next/, .env.local, etc.
+
+
+SOURCE CODE - src/
+════════════════════════════════════════════════════════════════════════════════
+
+src/app/
+├── layout.tsx                      [Root Layout]
+│   ├── Metadata (title, description)
+│   ├── HTML & body structure
+│   └── Global Tailwind classes
+│
+├── globals.css                     [Global Styles]
+│   ├── Tailwind directives (@tailwind)
+│   ├── Leaflet customizations
+│   ├── Timeline scrollbar styling
+│   └── Slide animations (@keyframes slideInRight)
+│
+├── page.tsx                        [HALAMAN UTAMA - /]
+│   ├── Main application interface (13.2 KB)
+│   ├── State Management:
+│   │   ├── selectedPeriod (filter)
+│   │   ├── searchQuery (search)
+│   │   ├── selectedEvent (detail)
+│   │   ├── isDrawerOpen (panel visibility)
+│   │   └── timelineScroll (position tracking)
+│   │
+│   ├── Layout Components:
+│   │   ├── Header (title + description)
+│   │   ├── Left Sidebar:
+│   │   │   ├── Search bar
+│   │   │   ├── Filter buttons (Semua + 4 periode)
+│   │   │   └── Event list
+│   │   │
+│   │   ├── Center - Map Container:
+│   │   │   ├── MapComponent (dynamic, ssr: false)
+│   │   │   └── Timeline Bottom (horizontal scroll)
+│   │   │
+│   │   └── Right Panel:
+│   │       ├── Close button
+│   │       ├── Period & year badges
+│   │       ├── Title & location
+│   │       ├── Historical summary
+│   │       ├── Key figures
+│   │       └── PGSD Pedagogics Box:
+│   │           ├── Character value
+│   │           ├── SD analogy
+│   │           └── Discussion prompt
+│   │
+│   └── Responsive: 3-column desktop layout
+│
+└── kuis/
+    └── page.tsx                    [HALAMAN EVALUASI - /kuis]
+        ├── Main quiz interface (21.54 KB)
+        ├── Three screens:
+        │   ├── Mode selection menu
+        │   ├── Mode 1: Timeline sorting
+        │   │   ├── 5 random events
+        │   │   ├── Move up/down buttons
+        │   │   └── Results with scoring
+        │   │
+        │   └── Mode 2: Multiple choice
+        │       ├── 5 random questions
+        │       ├── Lokasi geografis questions
+        │       ├── Nilai karakter questions
+        │       └── Results with answers
+        │
+        └── Full-screen gradient backgrounds
+
+
+COMPONENTS - src/components/
+════════════════════════════════════════════════════════════════════════════════
+
+├── MapComponent.tsx                [Interactive Map Component]
+    ├── Props:
+    │   ├── events: SirahEvent[]
+    │   ├── selectedEvent: SirahEvent | null
+    │   ├── onSelectEvent: (event) => void
+    │   └── showHijrahRoute: boolean
+    │
+    ├── Features:
+    │   ├── MapContainer (25.8°N, 40.5°E, zoom 5)
+    │   ├── TileLayer (CartoDB Positron)
+    │   ├── Custom Markers:
+    │   │   ├── SVG pins with period colors
+    │   │   ├── Ping animation on select
+    │   │   ├── Sizes: 30px (normal), 38px (selected)
+    │   │   └── Colors: #10B981, #F59E0B, #3B82F6, #8B5CF6
+    │   │
+    │   ├── Polyline Route:
+    │   │   ├── Mekah → Gua Tsur → Quba → Madinah
+    │   │   ├── Dashed style (8,8 px)
+    │   │   ├── Amber color (#F59E0B)
+    │   │   └── 85% opacity
+    │   │
+    │   ├── Camera Controller:
+    │   │   ├── Flying animation (1.4s)
+    │   │   ├── Zoom 8 on selected
+    │   │   └── Reset to default on deselect
+    │   │
+    │   ├── Legend Box:
+    │   │   ├── Position: bottom-left
+    │   │   ├── 4 periods + hijrah route
+    │   │   └── Color indicator dots
+    │   │
+    │   └── Popup Info (on click):
+    │       ├── Period badge
+    │       ├── Title
+    │       ├── Location
+    │       └── "Buka Materi Pedagogis" button
+
+
+TYPES - src/types/
+════════════════════════════════════════════════════════════════════════════════
+
+└── sirah.ts                        [Type Definitions]
+    ├── SirahPeriod type:
+    │   └── "Mekah" | "Hijrah" | "Madinah" | "Khulafaur Rasyidin"
+    │
+    ├── PgsdPedagogy interface:
+    │   ├── characterValue: string (nilai karakter)
+    │   ├── sdAnalogy: string (analogi untuk SD)
+    │   └── discussionPrompt: string (pertanyaan diskusi)
+    │
+    └── SirahEvent interface:
+        ├── id: string
+        ├── order: number
+        ├── title: string
+        ├── locationName: string
+        ├── period: SirahPeriod
+        ├── yearHijri: string
+        ├── yearGregorian: string
+        ├── coordinates: [number, number]
+        ├── keyFigures: string[]
+        ├── summary: string
+        └── pgsdPedagogy: PgsdPedagogy
+
+
+DATA - src/data/
+════════════════════════════════════════════════════════════════════════════════
+
+└── sirahData.json                  [Event Database]
+    ├── Array of SirahEvent objects
+    ├── Current: 5+ peristiwa
+    ├── Structure per event:
+    │   ├── evt-01: Kelahiran Nabi
+    │   ├── evt-02: Turunnya Wahyu Pertama
+    │   ├── evt-03: Dakwah ke Thaif
+    │   ├── evt-04: Pembangunan Masjid Quba
+    │   └── evt-05: Perjanjian Hudaibiyah
+    │
+    └── Expandable untuk 20+ events di phase 2
+
+
+DOCUMENTATION
+════════════════════════════════════════════════════════════════════════════════
+
+├── README.md                       [Project Overview]
+│   └── Features, tech stack, installation, folder structure
+│
+├── SETUP.md                        [Installation Guide]
+│   ├── Prerequisites
+│   ├── Step-by-step installation
+│   ├── Dev server & production build
+│   ├── Troubleshooting
+│   └── Project structure explanation
+│
+├── spec.md                         [Technical Specification]
+│   ├── Project overview
+│   ├── Tech stack
+│   ├── Functional requirements
+│   ├── Data schema
+│   └── Feature details
+│
+├── TASKS_COMPLETED.md              [Task Checklist]
+│   ├── Task 1: Initialization
+│   ├── Task 2: Types & Data
+│   ├── Task 3: MapComponent
+│   ├── Main page features
+│   ├── Quiz page features
+│   └── Status: ✅ COMPLETE
+│
+├── IMPLEMENTATION_SUMMARY.md       [Implementation Details]
+│   ├── Completion checklist
+│   ├── File structure
+│   ├── Setup instructions
+│   ├── Testing checklist
+│   ├── Color scheme
+│   ├── Tech stack details
+│   ├── File size analysis
+│   └── Future roadmap
+│
+└── PROJECT_STRUCTURE.txt           [This file]
+    └── Visual project structure
+
+
+════════════════════════════════════════════════════════════════════════════════
+                            ROUTING STRUCTURE
+════════════════════════════════════════════════════════════════════════════════
+
+/                                    Halaman Utama
+├── Components:
+│   ├── MapComponent (dynamic, ssr: false)
+│   ├── Left Sidebar (search, filter, events)
+│   ├── Center Map + Timeline
+│   └── Right Detail Panel
+│
+└── Features:
+    ├── Interactive map
+    ├── Filter & search
+    ├── Timeline navigation
+    └── Pedagogical details
+
+/kuis                                Halaman Evaluasi
+├── Mode Selection Menu
+│   ├── Mode 1: Timeline Sorting
+│   └── Mode 2: MCQ Quiz
+│
+└── Features:
+    ├── Random event selection
+    ├── Score calculation
+    └── Detailed results
+
+
+════════════════════════════════════════════════════════════════════════════════
+                          DATA FLOW OVERVIEW
+════════════════════════════════════════════════════════════════════════════════
+
+sirahData.json
+    ↓
+    └─→ src/app/page.tsx
+        ├─→ Filter: selectedPeriod
+        ├─→ Search: searchQuery
+        ├─→ Sorted: order
+        └─→ MapComponent + Timeline + DetailPanel
+
+sirahData.json
+    ↓
+    └─→ src/app/kuis/page.tsx
+        ├─→ Mode 1: Random shuffle → user reorder → scoring
+        └─→ Mode 2: Random questions → user answers → scoring
+
+
+════════════════════════════════════════════════════════════════════════════════
+                        STATE MANAGEMENT
+════════════════════════════════════════════════════════════════════════════════
+
+PAGE (index)
+├── selectedPeriod: "Semua" | SirahPeriod
+├── searchQuery: string
+├── selectedEvent: SirahEvent | null
+├── timelineScroll: number
+└── isDrawerOpen: boolean
+
+KUIS PAGE
+├── quizMode: "timeline" | "pilihan" | null
+├── timelineState:
+│   ├── events: SirahEvent[]
+│   ├── submitted: boolean
+│   ├── score: number | null
+│   └── correctOrder: SirahEvent[]
+└── multiChoiceState:
+    ├── questions: MultiChoiceQuestion[]
+    ├── answers: (number | null)[]
+    ├── submitted: boolean
+    └── score: number | null
+
+
+════════════════════════════════════════════════════════════════════════════════
+                          FILE SIZE ANALYSIS
+════════════════════════════════════════════════════════════════════════════════
+
+Component Files:
+├── page.tsx (kuis)          21.54 KB   (Halaman evaluasi)
+├── page.tsx (utama)         13.20 KB   (Halaman utama)
+├── MapComponent.tsx          6.84 KB   (Komponen peta)
+├── sirahData.json           12.27 KB   (Data peristiwa)
+└── sirah.ts                  0.49 KB   (Type definitions)
+                           ───────────
+                           54.34 KB
+
+Configuration Files:
+├── next.config.js            0.14 KB
+├── package.json              0.63 KB
+├── tailwind.config.ts        0.45 KB
+├── tsconfig.json             0.77 KB
+├── postcss.config.js         0.08 KB
+└── .gitignore                0.26 KB
+                           ───────────
+                            2.33 KB
+
+Documentation:
+├── IMPLEMENTATION_SUMMARY.md  5.11 KB
+├── SETUP.md                   3.92 KB
+├── TASKS_COMPLETED.md         5.11 KB
+├── README.md                  2.86 KB
+├── spec.md                    8.79 KB
+└── PROJECT_STRUCTURE.txt      (this file)
+                           ───────────
+                           ~26 KB
+
+TOTAL (without node_modules): ~83 KB
+
+
+════════════════════════════════════════════════════════════════════════════════
+                       COLOR PALETTE & SEMANTICS
+════════════════════════════════════════════════════════════════════════════════
+
+Period Colors (Leaflet markers & UI):
+├── Mekah              #10B981  (Emerald)        🟢 Hijau Zamrud
+├── Hijrah             #F59E0B  (Amber)          🟡 Kuning Emas
+├── Madinah            #3B82F6  (Blue)           🔵 Biru Safir
+└── Khulafaur Rasyidin #8B5CF6  (Purple)         🟣 Ungu Royal
+
+UI Elements:
+├── Primary (buttons)   #0F172A  (Slate-900)     ⬛ Hitam Gelap
+├── Secondary           #E2E8F0  (Slate-200)     ⬜ Abu Muda
+├── Background          #F1F5F9  (Slate-50)      ⬜ Putih Muda
+├── Text Primary        #0F172A  (Slate-900)     ⬛ Teks Gelap
+└── Text Secondary      #64748B  (Slate-500)     ⚫ Teks Sedang
+
+
+════════════════════════════════════════════════════════════════════════════════
+                          NEXT STEPS
+════════════════════════════════════════════════════════════════════════════════
+
+1. INSTALL DEPENDENCIES
+   $ npm install
+
+2. RUN DEVELOPMENT SERVER
+   $ npm run dev
+
+3. ACCESS APPLICATION
+   Browser → http://localhost:3000
+
+4. TEST FEATURES
+   - Peta interaktif & markers
+   - Filter & search functionality
+   - Timeline navigation
+   - Detail panel
+   - Quiz Mode 1 & Mode 2
+
+5. BUILD FOR PRODUCTION
+   $ npm run build
+   $ npm start
+
+════════════════════════════════════════════════════════════════════════════════
+END OF STRUCTURE DOCUMENTATION
+════════════════════════════════════════════════════════════════════════════════

@@ -1,0 +1,206 @@
+[
+  {
+    "id": "evt-01",
+    "order": 1,
+    "title": "Kelahiran Nabi & Peristiwa Tahun Gajah",
+    "locationName": "Mekah Al-Mukarramah",
+    "period": "Mekah",
+    "yearHijri": "53 SH",
+    "yearGregorian": "570 M",
+    "coordinates": [21.4225, 39.8262],
+    "keyFigures": ["Nabi Muhammad SAW", "Abdul Muthalib", "Aminah binti Wahb", "Abrahah"],
+    "summary": "Nabi Muhammad SAW lahir dalam keadaan yatim di Mekah pada tahun yang bertepatan dengan gagalnya serangan pasukan bergajah pimpinan Abrahah yang hendak menghancurkan Ka'bah. Peristiwa ini diabadikan dalam Surah Al-Fil sebagai bukti penjagaan Allah terhadap Baitullah.",
+    "pgsdPedagogy": {
+      "characterValue": "Ketangguhan, Kemandirian, & Keyakinan kepada Allah",
+      "sdAnalogy": "Meskipun tumbuh tanpa ayah sejak lahir, Nabi Muhammad tumbuh menjadi anak yang jujur, mandiri, dan penyayang. Kekuatan besar seperti pasukan gajah sekalipun tidak akan mampu mengalahkan kebenaran yang dijaga Allah.",
+      "discussionPrompt": "Sikap terpuji apa yang bisa kita teladani dari masa kecil Nabi Muhammad SAW di rumah dan di sekolah?"
+    }
+  },
+  {
+    "id": "evt-02",
+    "order": 2,
+    "title": "Turunnya Wahyu Pertama",
+    "locationName": "Gua Hira, Jabal Nur (Mekah)",
+    "period": "Mekah",
+    "yearHijri": "13 SH",
+    "yearGregorian": "610 M",
+    "coordinates": [21.4575, 39.8592],
+    "keyFigures": ["Nabi Muhammad SAW", "Malaikat Jibril", "Khadijah binti Khuwailid"],
+    "summary": "Pada usia 40 tahun, Nabi Muhammad SAW menerima wahyu pertama berupa Surah Al-Alaq ayat 1–5 melalui Malaikat Jibril saat berkhalwat di Gua Hira. Peristiwa ini menandai dimulainya masa kenabian sekaligus tonggak revolusi ilmu pengetahuan dan literasi dalam Islam.",
+    "pgsdPedagogy": {
+      "characterValue": "Gemar Membaca & Rasa Ingin Tahu",
+      "sdAnalogy": "Perintah pertama Allah kepada Nabi bukanlah perintah yang rumit, melainkan 'Iqra' yang berarti bacalah. Membaca dan belajar adalah kunci pembuka semua ilmu bagi anak-anak.",
+      "discussionPrompt": "Mengapa perintah pertama yang diterima Nabi Muhammad adalah membaca, bukan yang lain?"
+    }
+  },
+  {
+    "id": "evt-03",
+    "order": 3,
+    "title": "Dakwah ke Kota Thaif",
+    "locationName": "Thaif, Arab Saudi",
+    "period": "Mekah",
+    "yearHijri": "3 SH",
+    "yearGregorian": "619 M",
+    "coordinates": [21.2703, 40.4158],
+    "keyFigures": ["Nabi Muhammad SAW", "Zaid bin Haritsah", "Addas"],
+    "summary": "Setelah wafatnya Abu Thalib dan Khadijah pada Tahun Kesedihan, Nabi berangkat ke Thaif untuk mencari perlindungan dakwah. Penduduk Thaif menolak dengan kasar dan melempari Nabi dengan batu hingga terluka, namun Nabi menolak tawaran malaikat untuk menimpakan azab dan justru mendoakan kebaikan bagi mereka.",
+    "pgsdPedagogy": {
+      "characterValue": "Sabar, Pemaaf, & Anti-Kekerasan",
+      "sdAnalogy": "Saat diejek atau disakiti teman, membalas dengan kemarahan hanya memperbesar masalah. Kekuatan sejati adalah mampu menahan marah dan memaafkan seperti yang dicontohkan Nabi di Thaif.",
+      "discussionPrompt": "Apa yang sebaiknya kamu lakukan jika kebaikanmu dibalas dengan ejekan oleh teman di kelas?"
+    }
+  },
+  {
+    "id": "evt-04",
+    "order": 4,
+    "title": "Peristiwa Isra Mi'raj",
+    "locationName": "Masjidil Aqsa, Yerusalem",
+    "period": "Mekah",
+    "yearHijri": "1 SH",
+    "yearGregorian": "621 M",
+    "coordinates": [31.7761, 35.2358],
+    "keyFigures": ["Nabi Muhammad SAW", "Malaikat Jibril", "Abu Bakar Ash-Shiddiq"],
+    "summary": "Perjalanan malam Nabi Muhammad SAW dari Masjidil Haram di Mekah menuju Masjidil Aqsa di Yerusalem, lalu naik ke Sidratul Muntaha. Dalam peristiwa ini Allah mensyariatkan kewajiban salat lima waktu secara langsung sebagai tiang agama dan sarana komunikasi harian seorang hamba dengan Tuhannya.",
+    "pgsdPedagogy": {
+      "characterValue": "Disiplin Ibadah & Kejujuran",
+      "sdAnalogy": "Salat lima waktu adalah hadiah istimewa dari perjalanan Isra Mi'raj. Melaksanakan salat tepat waktu melatih kita menjadi anak yang disiplin dan selalu mengingat Allah.",
+      "discussionPrompt": "Bagaimana cara kita menjaga kedisiplinan salat lima waktu di tengah kegiatan bermain dan belajar?"
+    }
+  },
+  {
+    "id": "evt-05",
+    "order": 5,
+    "title": "Persembunyian di Gua Tsur",
+    "locationName": "Gua Tsur, Selatan Mekah",
+    "period": "Hijrah",
+    "yearHijri": "1 H",
+    "yearGregorian": "622 M",
+    "coordinates": [21.3772, 39.8497],
+    "keyFigures": ["Nabi Muhammad SAW", "Abu Bakar Ash-Shiddiq", "Asma binti Abu Bakar", "Abdullah bin Uraiqith"],
+    "summary": "Dalam perjalanan hijrah menuju Yatsrib, Nabi dan Abu Bakar bersembunyi selama tiga hari di Gua Tsur arah selatan Mekah untuk mengecoh pengejaran kaum Quraisy. Strategi ini melibatkan pembagian peran keluarga Abu Bakar untuk menyuplai logistik dan informasi secara rahasia.",
+    "pgsdPedagogy": {
+      "characterValue": "Kerja Sama, Perencanaan Matang, & Tawakal",
+      "sdAnalogy": "Sebelum berdoa meminta pertolongan Allah, kita harus berusaha dan merencanakan sesuatu sebaik mungkin, seperti belajar sungguh-sungguh sebelum ujian.",
+      "discussionPrompt": "Mengapa Nabi Muhammad memilih jalur ke arah selatan menuju Gua Tsur padahal kota Madinah berada di arah utara?"
+    }
+  },
+  {
+    "id": "evt-06",
+    "order": 6,
+    "title": "Pembangunan Masjid Quba & Persaudaraan Madinah",
+    "locationName": "Quba & Madinah Al-Munawwarah",
+    "period": "Madinah",
+    "yearHijri": "1 H",
+    "yearGregorian": "622 M",
+    "coordinates": [24.4392, 39.6173],
+    "keyFigures": ["Nabi Muhammad SAW", "Kaum Muhajirin", "Kaum Anshar"],
+    "summary": "Setibanya di pinggiran Madinah, langkah pertama Nabi adalah membangun Masjid Quba sebagai pusat ibadah dan pembinaan umat. Selanjutnya, Nabi mempersaudarakan kaum Muhajirin dengan kaum Anshar serta menyusun Piagam Madinah sebagai konstitusi hidup berdampingan secara damai antarumat beragama.",
+    "pgsdPedagogy": {
+      "characterValue": "Persaudaraan, Toleransi, & Kepedulian Sosial",
+      "sdAnalogy": "Ketika ada teman baru pindah ke sekolah kita, kita harus menyambutnya dengan ramah, membantu beradaptasi, dan berbagi seperti kaum Anshar menyambut kaum Muhajirin.",
+      "discussionPrompt": "Bagaimana cara kita mempraktikkan sikap kaum Anshar jika ada siswa baru di kelas kita?"
+    }
+  },
+  {
+    "id": "evt-07",
+    "order": 7,
+    "title": "Perang Badar Kubra",
+    "locationName": "Lembah Badar, Barat Daya Madinah",
+    "period": "Madinah",
+    "yearHijri": "2 H",
+    "yearGregorian": "624 M",
+    "coordinates": [23.7819, 38.7917],
+    "keyFigures": ["Nabi Muhammad SAW", "Hamzah bin Abdul Muthalib", "Hubab bin Mundzir"],
+    "summary": "Pertempuran besar pertama antara 313 pasukan muslim melawan sekitar 1.000 pasukan Quraisy. Kemenangan umat Islam dicapai berkat kedisiplinan barisan, kesediaan Nabi menerima usul strategi penempatan pos air dari sahabat Hubab bin Mundzir, serta pertolongan Allah.",
+    "pgsdPedagogy": {
+      "characterValue": "Keterbukaan Menerima Pendapat & Kekompakan",
+      "sdAnalogy": "Seorang pemimpin yang baik mau mendengarkan ide bagus dari anggotanya. Dalam kerja kelompok, semua teman punya pendapat berharga yang bisa membawa keberhasilan.",
+      "discussionPrompt": "Pelajaran apa yang bisa kita ambil dari sikap Nabi yang menerima usul strategi dari sahabatnya?"
+    }
+  },
+  {
+    "id": "evt-08",
+    "order": 8,
+    "title": "Perjanjian Hudaibiyah",
+    "locationName": "Al-Hudaibiyah, Barat Mekah",
+    "period": "Madinah",
+    "yearHijri": "6 H",
+    "yearGregorian": "628 M",
+    "coordinates": [21.4419, 39.6075],
+    "keyFigures": ["Nabi Muhammad SAW", "Suhail bin Amr", "Utsman bin Affan"],
+    "summary": "Kesepakatan gencatan senjata selama 10 tahun antara umat Islam Madinah dan Quraisy Mekah. Meskipun butir perjanjian tampak mengalah pada tuntutan Quraisy, visi jangka panjang Nabi membuka ruang dakwah damai sehingga jumlah pemeluk Islam meningkat pesat dalam dua tahun berikutnya.",
+    "pgsdPedagogy": {
+      "characterValue": "Cinta Damai & Berpikir Jangka Panjang",
+      "sdAnalogy": "Mengalah sedikit demi menjaga perdamaian dan pertemanan jauh lebih mulia daripada bertengkar untuk membuktikan siapa yang paling menang.",
+      "discussionPrompt": "Mengapa Nabi Muhammad lebih memilih perjanjian damai daripada berperang saat di Hudaibiyah?"
+    }
+  },
+  {
+    "id": "evt-09",
+    "order": 9,
+    "title": "Fathu Makkah (Pembebasan Kota Mekah)",
+    "locationName": "Bukit Shafa & Masjidil Haram, Mekah",
+    "period": "Madinah",
+    "yearHijri": "8 H",
+    "yearGregorian": "630 M",
+    "coordinates": [21.4248, 39.8285],
+    "keyFigures": ["Nabi Muhammad SAW", "Abu Sufyan", "Bilal bin Rabah"],
+    "summary": "Setelah Quraisy melanggar Perjanjian Hudaibiyah, Nabi memimpin 10.000 pasukan memasuki Mekah secara damai tanpa pertumpahan darah. Nabi memberikan amnesti umum kepada seluruh penduduk Mekah yang dahulu memusuhinya serta membersihkan Ka'bah dari berhala.",
+    "pgsdPedagogy": {
+      "characterValue": "Rendah Hati saat Menang & Pemaaf",
+      "sdAnalogy": "Saat kita menang lomba atau berhasil menjadi juara kelas, kita tidak boleh sombong atau mengejek teman yang kalah, melainkan tetap rendah hati.",
+      "discussionPrompt": "Apa yang dilakukan Nabi Muhammad kepada penduduk Mekah ketika berhasil menguasai kota tersebut?"
+    }
+  },
+  {
+    "id": "evt-10",
+    "order": 10,
+    "title": "Kodifikasi Al-Qur'an (Masa Abu Bakar Ash-Shiddiq)",
+    "locationName": "Masjid Nabawi, Madinah",
+    "period": "Khulafaur Rasyidin",
+    "yearHijri": "12 H",
+    "yearGregorian": "633 M",
+    "coordinates": [24.4672, 39.6111],
+    "keyFigures": ["Abu Bakar Ash-Shiddiq", "Umar bin Khattab", "Zaid bin Tsabit"],
+    "summary": "Menyusul gugurnya banyak penghafal Al-Qur'an dalam Perang Yamamah, Khalifah Abu Bakar atas usulan Umar bin Khattab menugaskan Zaid bin Tsabit untuk mengumpulkan seluruh catatan wahyu ke dalam satu bundel mushaf yang terverifikasi secara ketat.",
+    "pgsdPedagogy": {
+      "characterValue": "Teliti, Tanggung Jawab, & Menjaga Amanah",
+      "sdAnalogy": "Berkat ketelitian para sahabat mengumpulkan catatan Al-Qur'an, hari ini kita bisa membaca mushaf Al-Qur'an dengan rapi dan terjaga keasliannya.",
+      "discussionPrompt": "Bagaimana cara kita ikut menjaga kemuliaan Al-Qur'an dalam kehidupan sehari-hari?"
+    }
+  },
+  {
+    "id": "evt-11",
+    "order": 11,
+    "title": "Keadilan Sosial & Jaminan Masyarakat (Masa Umar bin Khattab)",
+    "locationName": "Baitul Maqdis, Yerusalem",
+    "period": "Khulafaur Rasyidin",
+    "yearHijri": "16 H",
+    "yearGregorian": "637 M",
+    "coordinates": [31.7785, 35.2298],
+    "keyFigures": ["Umar bin Khattab", "Sophronius", "Abu Ubaidah bin Jarrah"],
+    "summary": "Khalifah Umar bin Khattab menerima penyerahan kunci kota Yerusalem secara damai dan menerbitkan Piagam Aelia yang menjamin keamanan tempat ibadah serta kebebasan beragama penduduk setempat. Di masa pemerintahannya, ia juga merintis sistem Baitul Mal dan kalender Hijriah.",
+    "pgsdPedagogy": {
+      "characterValue": "Adil, Sederhana, & Menghormati Pemeluk Agama Lain",
+      "sdAnalogy": "Sebagai pemimpin besar, Umar bin Khattab tetap hidup sederhana dan memastikan semua warga, apa pun agamanya, merasa aman dan terlindungi.",
+      "discussionPrompt": "Mengapa Umar bin Khattab menolak salat di dalam gereja saat berkunjung ke Yerusalem?"
+    }
+  },
+  {
+    "id": "evt-12",
+    "order": 12,
+    "title": "Standarisasi Mushaf Utsmani & Pusat Ilmu Kufah",
+    "locationName": "Kufah, Irak",
+    "period": "Khulafaur Rasyidin",
+    "yearHijri": "30–36 H",
+    "yearGregorian": "651–657 M",
+    "coordinates": [32.0289, 44.4008],
+    "keyFigures": ["Utsman bin Affan", "Ali bin Abi Thalib", "Abul Aswad Ad-Du'ali"],
+    "summary": "Meluasnya wilayah Islam mendorong Khalifah Utsman bin Affan menyeragamkan penulisan Mushaf Al-Qur'an standar agar tidak terjadi perbedaan bacaan di berbagai daerah. Dilanjutkan pada masa Khalifah Ali bin Abi Thalib yang memindahkan pusat pemerintahan ke Kufah serta merintis peletakan tanda baca dasar bahasa Arab untuk memudahkan pelajar non-Arab.",
+    "pgsdPedagogy": {
+      "characterValue": "Persatuan, Peduli Pendidikan, & Inovasi",
+      "sdAnalogy": "Penyeragaman mushaf dan pemberian tanda baca harakat membuat anak-anak di seluruh dunia, termasuk di Indonesia, bisa membaca Al-Qur'an dengan mudah dan seragam.",
+      "discussionPrompt": "Apa manfaat penyeragaman penulisan mushaf Al-Qur'an bagi umat Islam di seluruh dunia?"
+    }
+  }
+]
