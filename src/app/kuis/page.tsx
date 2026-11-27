@@ -1,6 +1,6 @@
 "use client";
 
-import { useState, useMemo } from "react";
+import { useState } from "react";
 import { ChevronUp, ChevronDown, ArrowLeft, CheckCircle, XCircle } from "lucide-react";
 import Link from "next/link";
 import sirahData from "@/data/sirahData.json";
